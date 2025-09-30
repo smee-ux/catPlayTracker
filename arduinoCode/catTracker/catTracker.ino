@@ -37,7 +37,7 @@ void setup() {
 void loop() {
 
 incrementSwitchState = digitalRead(incrementButton);
-resetSwitchState = digitalRead(resetSwitchState);
+resetSwitchState = digitalRead(resetButton);
 
 // Increment button counts up 1, if over 3, reset counter to 0
   if (incrementSwitchState == HIGH){
@@ -45,9 +45,11 @@ resetSwitchState = digitalRead(resetSwitchState);
     if(counter > 3){
       counter = 0;
     }
-  delay(500);  
+  delay(300);  
   }
-  Serial.println(counter);
+  Serial.print(counter);
+  Serial.print(incrementSwitchState);
+  Serial.println(resetSwitchState);
 
 // If reset button is pressed set counter to 0
   if (resetSwitchState == HIGH){
