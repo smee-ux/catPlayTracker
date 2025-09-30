@@ -2,22 +2,27 @@
 // This is the program for the cat tracker
 //
 
-
 // Include library for servo
 #include <Servo.h>
 
-Servo myServo;
+Servo myServo; // Defining servo
 
 
-// Button will be connected to D2 and D3
+// Increment button will be connected to pin 2
 int const incrementButton = 2;
-int const resetButton = 3;
-
+int incrementSwitchState = 0;
 int counter = 0;
-int switchState = 0;
-int angle;
+
+// Reset button will be connected to pin 3
+int const resetButton = 3;
+int resetSwitchState = 0;
+
+
+int angle; // Angle for servo
 
 void setup() {
+
+// Pinmode for buttons
   pinMode(incrementButton, INPUT);
   pinMode(resetButton, INPUT);
 
@@ -30,10 +35,12 @@ void setup() {
 }
 
 void loop() {
-switchState = digitalRead(incrementButton);
+
+incrementSwitchState = digitalRead(incrementButton);
+resetSwitchState = digitalRead(resetSwitchState);
 
 // Increment button counts up 1, if over 3, reset counter to 0
-  if (switchState == HIGH){
+  if (incrementSwitchState == HIGH){
   counter = ++counter;
     if(counter > 3){
       counter = 0;
@@ -41,6 +48,11 @@ switchState = digitalRead(incrementButton);
   delay(500);  
   }
   Serial.println(counter);
+
+// If reset button is pressed set counter to 0
+  if (resetSwitchState == HIGH){
+    counter = 0;
+  }
 
 // Posistions servo depentent on counter value
 myServo.write(angle = 179 / 3 * counter);
