@@ -49,6 +49,7 @@ void loop() {
         counter = ++counter;
       if(counter > 3){
         counter = 0;
+        happyJingle();
       }
     }
     prevIncrementSwitchState = incrementSwitchState;
@@ -61,6 +62,14 @@ void loop() {
 // If reset button is pressed set counter to 0
   if(resetSwitchState != prevResetSwitchState){
      if (resetSwitchState == HIGH){
+      // Play happy jingle if count is at 3, else play sad
+      if(counter == 3){
+        happyJingle();
+      }
+      else{
+        sadJingle();
+      }
+      
       counter = 0;
      }
     prevResetSwitchState = resetSwitchState;
