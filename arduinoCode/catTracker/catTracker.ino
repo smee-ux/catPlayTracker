@@ -3,7 +3,7 @@
 //
 
 // Include library for servo
-#include <Servo.h>
+#include <Servo.h> // Disables PWM functionality for pin 9 and 10 
 
 Servo myServo; // Defining servo
 
@@ -15,8 +15,8 @@ int prevIncrementSwitchState = 0;
 
 int counter = 0;
 
-// Reset button will be connected to pin 3
-int const resetButton = 3;
+// Reset button will be connected to pin 4
+int const resetButton = 4;
 int resetSwitchState = 0;
 int prevResetSwitchState  = 0;
 
