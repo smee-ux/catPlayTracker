@@ -1,4 +1,4 @@
-# catTracker
+# catPlayTracker
 This is daily cat play tracker, to practice Arduino
 
 # toDo list
