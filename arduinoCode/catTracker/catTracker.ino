@@ -15,8 +15,8 @@ int prevIncrementSwitchState = 0;
 
 int counter = 0;
 
-// Reset button will be connected to pin 4
-int const resetButton = 4;
+// Reset button will be connected to pin 5
+int const resetButton = 5;
 int resetSwitchState = 0;
 int prevResetSwitchState  = 0;
 

@@ -12,12 +12,12 @@ void happyJingle(){
 }
 
 void sadJingle(){
-  tone(piezo, 146.83,350);
+  tone(piezo, 293.66,350);
   delay(400);
-  tone(piezo, 138.59,350);
+  tone(piezo, 277.18,350);
   delay(400);
-  tone(piezo, 130.81,350);
+  tone(piezo, 261.63,350);
   delay(400);
-  tone(piezo, 123.47,1500);
+  tone(piezo, 246.94,1500);
   delay(1500);
 }
