@@ -2,7 +2,6 @@
 This is daily cat play tracker, to practice Arduino
 
 # toDo list
-<<<<<<< HEAD
 [] Update schematic with new prototype
 [] Design enclosure
 =======
@@ -10,7 +9,5 @@ This is daily cat play tracker, to practice Arduino
 
 [ ] Design housing for project
 
-
->>>>>>> 4d690459e1b9063e12fa065464c34b8f158ede36
 
 
