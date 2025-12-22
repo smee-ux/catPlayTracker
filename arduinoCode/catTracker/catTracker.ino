@@ -47,9 +47,11 @@ void loop() {
   if(incrementSwitchState != prevIncrementSwitchState){
      if (incrementSwitchState == HIGH){
         counter = ++counter;
-      if(counter > 3){
-        counter = 0;
+      if(counter == 3){
         happyJingle();
+      }
+      else if(counter > 3){
+        counter = 0;
       }
     }
     prevIncrementSwitchState = incrementSwitchState;
@@ -64,7 +66,6 @@ void loop() {
      if (resetSwitchState == HIGH){
       // Play happy jingle if count is at 3, else play sad
       if(counter == 3){
-        happyJingle();
       }
       else{
         sadJingle();
